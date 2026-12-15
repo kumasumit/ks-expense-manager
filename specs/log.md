@@ -1,3 +1,7 @@
+# 2026-12-15
+
+* **Creation**: [Build plan v2](plan-v2.md) (`D58`): finalized Room v4 (`MIGRATION_3_4`) unified ledger, Card/EMI/IOU math & billing carry-over, SQL-derived account balances, Class A SQLCipher + `.ksbackup` AES-256-GCM encryption, `ks-vault` AppLock extraction into `com.ks:utility-applock-android` (reboot-safe lockout, `>=210,000` PBKDF2 iterations on `Dispatchers.Default`), `lang/{en,hi}.json` localization, and three owner-approved dependencies (`sqlcipher-android`, `androidx.biometric`, `androidx.work:work-runtime-ktx`); repository stays paused (`D40`) with zero source edits.
+
 # 2026-11-27
 
 * **Update**: `android-v0.5.2` was never released: ks-utility `v0.18.2` came out between the rehearsal and the tag, and the tag run's ks-suite-check refused the older pin. The bump workflow moved the pin to `v0.18.2` by itself; the release is `android-v0.5.3`.
