@@ -1,0 +1,36 @@
+# Canonical AI ignore rules for KS-Suite (mirrored to .claudeignore)
+**/build/
+**/.gradle/
+**/target/
+**/node_modules/
+**/dist/
+scripts/node_modules/
+graphify-out/
+windows-dev-builds/
+.ks-private/
+.ks-private-restored/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.dmg
+*.msi
+*.exe
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+local.properties
+.env
+.env.*
+*.log
+*.so
+*.dylib
+*.dll
+*.mp4
+*.mkv
+# Keep lockfiles visible for ks-utility pin and dependency audits
+!Cargo.lock
+!package-lock.json

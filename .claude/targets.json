@@ -1,0 +1,5 @@
+{
+  "app": "ks-expense-manager",
+  "targets": ["android-phone"],
+  "agents": ["android-phone-agent"]
+}
