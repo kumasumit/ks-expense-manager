@@ -169,7 +169,7 @@ data class TransactionEntity(
   - Extract and consolidate `ks-vault`'s audited `LockScreens`, `AccessiblePatternPad`, `NoLearningKeyboard`, `Lockout`, and `BiometricGate` so `ks-vault` and `ks-expense-manager` share one audited module (zero custom package prefixes).
   - PIN (4/6-digit), Pattern (3x3, >= 4 nodes), optional `BiometricPrompt`, `FLAG_SECURE`, `ProcessLifecycleOwner` grace (`0s`, `30s`, `60s`, `300s`).
   - **PBKDF2WithHmacSHA256 >= 210,000 iterations** on `Dispatchers.Default`, constant-time `MessageDigest.isEqual`, zeroed `CharArray`/`IntArray`.
-  - **Reboot-safe Lockout:** Persist `(bootCount = Settings.Global.BOOT_COUNT, lockoutUntilElapsed, failedAttempts, lockoutUntilWallMs)` so rebooting never clears active cooldowns.
+  - **Reboot-safe Lockout:** Persist `(bootCount = Settings.Global.BOOT_COUNT, lockoutUntilElapsed, failedAttempts)` through `utility-applock-android`, never a wall-clock time, so neither rebooting nor changing the clock clears an active cooldown.
 
 ---
 
